@@ -1,3 +1,3 @@
 export function analyzeCommits(_configuration, { commits }) {
-  return commits.length ? "patch" : undefined;
+  return commits.length ? 'patch' : undefined;
 }
