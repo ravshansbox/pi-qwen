@@ -32,8 +32,8 @@ Then select `qwen/coder-model`.
 ## Development
 
 ```bash
-npm install
-npm run check
+pnpm install
+pnpm run check
 ```
 
 ## Releases

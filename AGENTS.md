@@ -7,7 +7,7 @@
 
 ## Checks
 
-- Run `npm run check` before committing.
+- Run `pnpm run check` before committing.
 
 ## Version control
 
